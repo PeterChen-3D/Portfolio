@@ -49,16 +49,18 @@
     <article class="project-case reveal">
       <div class="case-top">
         <div class="case-tags"><span class="tag-pill">Blender</span><span class="tag-pill">Unreal Engine</span><span class="tag-pill">Environment</span></div>
-        <div class="case-title-col"><h3>3D 場景</h3><p class="case-summary">涵蓋中世紀房屋、廢墟遺址與山景氛圍三大主題，以 Blender Cycles 與 Unreal Engine 5 打造各具風格的場景作品。</p></div>
+        <div class="case-title-col"><h3>3D 場景</h3><p class="case-summary">涵蓋中世紀房屋、廢墟遺址、山景與城市四個主題，以 Blender Cycles 與 Unreal Engine 5 打造各具風格的場景作品。</p></div>
         <div class="case-arrow">↗</div>
       </div>
       <div class="auto-strip-wrap"><div class="auto-strip" data-speed="32" data-dir="right">
+        <button type="button" class="strip-card sz-l strip-card-video city-card" data-project="0" data-subcat="3" data-imgindex="0" aria-label="播放城市作品影片"><img src="./videos/City_Main.jpg" alt="" loading="lazy" draggable="false"><span>城市</span></button>
         <div class="strip-card sz-l" data-project="0" data-subcat="0" data-imgindex="0"><img src="./images/page/3d_scene/house-render-01.jpg" alt="House render" loading="lazy" draggable="false"></div>
         <div class="strip-card sz-l" data-project="0" data-subcat="1" data-imgindex="0"><img src="./images/page/3d_scene/ruins-render-01.jpg" alt="Ruins render" loading="lazy" draggable="false"></div>
         <div class="strip-card sz-l" data-project="0" data-subcat="2" data-imgindex="0"><img src="./images/page/3d_scene/mountain-render-02.jpg" alt="Mountain render" loading="lazy" draggable="false"></div>
         <div class="strip-card sz-m" data-project="0" data-subcat="0" data-imgindex="1"><img src="./images/page/3d_scene/house-render-02.jpg" alt="" loading="lazy" draggable="false"></div>
         <div class="strip-card sz-m" data-project="0" data-subcat="1" data-imgindex="1"><img src="./images/page/3d_scene/ruins-render-02.jpg" alt="" loading="lazy" draggable="false"></div>
         <div class="strip-card sz-m" data-project="0" data-subcat="2" data-imgindex="1"><img src="./images/page/3d_scene/mountain-render-01.jpg" alt="" loading="lazy" draggable="false"></div>
+        <div class="strip-card sz-l strip-card-video city-card" data-project="0" data-subcat="3" data-imgindex="0" aria-hidden="true"><img src="./videos/City_Main.jpg" alt="" loading="lazy" draggable="false"><span>城市</span></div>
         <div class="strip-card sz-l" data-project="0" data-subcat="0" data-imgindex="0"><img src="./images/page/3d_scene/house-render-01.jpg" alt="" loading="lazy" draggable="false"></div>
         <div class="strip-card sz-l" data-project="0" data-subcat="1" data-imgindex="0"><img src="./images/page/3d_scene/ruins-render-01.jpg" alt="" loading="lazy" draggable="false"></div>
         <div class="strip-card sz-l" data-project="0" data-subcat="2" data-imgindex="0"><img src="./images/page/3d_scene/mountain-render-02.jpg" alt="" loading="lazy" draggable="false"></div>
@@ -224,7 +226,7 @@
 
     const PROJECTS=[
       {title:'3D 場景',software:'Blender / Unreal Engine 5',tags:['Blender','Unreal Engine','Environment'],
-       desc:'涵蓋三個主題場景的系列作品。',
+       desc:'涵蓋四個主題場景的系列作品。',
        meta:[{label:'Software',val:'Blender · UE5'},{label:'Year',val:'2024–2025'},{label:'Type',val:'Environment Scene'}],
        subcats:[
          {name:'House',
@@ -261,6 +263,13 @@
            {type:'img',src:'./images/page/3d_scene/mountain-render-02.jpg'},
            {type:'img',src:'./images/page/3d_scene/mountain-render-01.jpg'},
            {type:'img',src:'./images/page/3d_scene/mountain-light.jpg'},
+         ]},
+         {name:'城市',
+          desc:'以霓虹燈與夜色呈現城市街景的 3D 短片。',
+          software:'Blender',
+          meta:[{label:'Software',val:'Blender'},{label:'Year',val:'2026'},{label:'Type',val:'Environment Scene'}],
+          media:[
+           {type:'video',src:'./videos/City_Main.mp4',thumb:'./videos/City_Main.jpg'},
          ]},
        ]},
       {title:'3D 模型',software:'Blender / Maya / XGen',tags:['Blender','Character','XGen'],

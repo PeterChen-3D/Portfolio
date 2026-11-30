@@ -149,6 +149,9 @@ model-viewer.hero-model { width: 100%; height: 100%; --poster-color: transparent
 .strip-card::after { content:'⊕'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: #fff; background: rgba(0,0,0,0); transition: background .3s,opacity .3s; opacity: 0; }
 .strip-card:hover::after { background: rgba(0,0,0,.35); opacity: 1; }
 .strip-card-video::before { content:'▶'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 2.4rem; color: #fff; z-index: 1; text-shadow: 0 2px 12px rgba(0,0,0,.6); pointer-events: none; }
+.city-card { border: 0; padding: 0; }
+.city-card span { position: absolute; left: 0; right: 0; bottom: 0; padding: 24px 16px 12px; text-align: left; color: #fff; font: 600 1rem/1.4 'DM Sans', sans-serif; background: linear-gradient(transparent, rgba(0,0,0,.78)); z-index: 1; }
+.city-card:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
 
 /* ── Lightbox ── */
 #lightbox { position: fixed; inset: 0; z-index: 3000; background: rgba(0,0,0,.92); backdrop-filter: blur(16px); display: flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transition: opacity .35s ease; }
